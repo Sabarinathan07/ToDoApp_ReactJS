@@ -1,7 +1,6 @@
 <h1 align="center">
 <a href="https://github.com/Sabarinathan07/ToDoApp_ReactJS">Simple Todo
 </a><br/><br/>
-<a href="https://todo-rctjs.herokuapp.com/">
 <img src="https://github.com/Sabarinathan07/ToDoApp_ReactJS/blob/master/screenshots/homepage.png?raw=true"></a>
 </br>
 </h1>
@@ -9,7 +8,6 @@
 <p align="center">
 </p>
 
-View a live demo of this project on [Heroku](https://todo-rctjs.herokuapp.com/)
 
 # Getting Started with Todo React App
 
